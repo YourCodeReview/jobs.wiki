@@ -217,10 +217,3 @@ curl -X GET "http://127.0.0.1:8000/api/jobs/1" -H "accept: application/json"
 ```bash
 curl -X GET "http://127.0.0.1:8000/api/locations/" -H "accept: application/json"
 ```
-
-### HTTP-статусы
-- 200 OK: Запрос выполнен успешно.
-- 404 Not Found: Ресурс не найден.
-- 422 Validation Error: Ошибка валидации данных.
-- 400 Bad Request: Неверный запрос.
-
