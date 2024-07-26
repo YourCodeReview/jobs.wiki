@@ -12,19 +12,19 @@
 **POST** `/jobs/`
 
 ### Входные параметры:
-  - **Reques body**:
-    ```json
-    {
-        "external_id": 0,
-        "company": "string",
-        "title": "string",
-        "salary": "string",
-        "address": "string",
-        "requirements": "string",
-        "responsibilities": "string",
-        "description": "string"
-    }
-    ```
+- **Reques body**:
+```json
+{
+  "external_id": 0,
+  "company": "string",
+  "title": "string",
+  "salary": "string",
+  "address": "string",
+  "requirements": "string",
+  "responsibilities": "string",
+  "description": "string"
+}
+```
     
   - `external_id` (integer): Внешний идентификатор вакансии
   - `company` (string): Название компании
@@ -37,39 +37,39 @@
 
 
 ### Возвращаемые данные:
-  - **200 OK**:
-    ```json
-    {
-        "external_id": 0,
-        "company": "string",
-        "title": "string",
-        "salary": "string",
-        "address": "string",
-        "requirements": "string",
-        "responsibilities": "string",
-        "description": "string"
-    }
-    ```
-  - **422 Validation Error**:
-    ```json
-    {
-        "detail": [
-            {
-                "loc": [
-                    "string"
-                ],
-                "msg": "string",
-                "type": "string"
-            }
-        ]
-    }
-    ```
-  - **500 Internal Server Error**:
-    ```json
-    {
-        "detail": "Internal Server Error"
-    }
-    ```
+- **200 OK**:
+```json
+{
+  "external_id": 0,
+  "company": "string",
+  "title": "string",
+  "salary": "string",
+  "address": "string",
+  "requirements": "string",
+  "responsibilities": "string",
+  "description": "string"
+}
+```
+- **422 Validation Error**:
+```json
+{
+  "detail": [
+      {
+          "loc": [
+              "string"
+          ],
+          "msg": "string",
+          "type": "string"
+      }
+  ]
+}
+```
+- **500 Internal Server Error**:
+```json
+{
+  "detail": "Internal Server Error"
+}
+```
 
 ### Пример запроса:
 ```bash
@@ -91,67 +91,67 @@ curl -X POST "http://127.0.0.1:8000/api/jobs/" -H "accept: application/json" -H 
 ### Возвращаемые данные:
   - **200 OK**:
 - *Response body*
-    ```json
-    {
-        "total_count": 3741,
-        "data": [
-            {
-                "id": 1,
-                "active": true,
-                "company_name": "БОТ",
-                "salary": "Не указана",
-                "location": "Удалённо",
-                "remote": true,
-                "url": "https://t.me/valentinalvl",
-                "description": "Удалённо (РФ). Компания разработчик программных продуктов и заказных решений.. Подробнее: https://telegra.ph/QA-Engineer--BFT-03-07",
-                "external_id": "129700",
-                "title": "Стажёр QA Engineer",
-                "speciality": "qa",
-                "internship": false
-            },
-            {
-                "id": 2,
-                "active": true,
-                "company_name": "Груша",
-                "salary": "Не указана",
-                "location": "Удалённо",
-                "remote": true,
-                "url": "https://t.me/HR04dev",
-                "description": "Привет! Мы – Груша, небольшой финтех-стартап, связанный с процессингом платежей за рубежом. мы делаем криптопроекты и криптопродукты. Нам важен каждый член нашей команды.",
-                "external_id": "1",
-                "title": "Frontend Developer",
-                "speciality": "frontend",
-                "internship": false
-            }
-        ]
-    }
-    ...
-    ```
+```json
+{
+    "total_count": 3741,
+    "data": [
+        {
+            "id": 1,
+            "active": true,
+            "company_name": "БОТ",
+            "salary": "Не указана",
+            "location": "Удалённо",
+            "remote": true,
+            "url": "https://t.me/valentinalvl",
+            "description": "Удалённо (РФ). Компания разработчик программных продуктов и заказных решений.. Подробнее: https://telegra.ph/QA-Engineer--BFT-03-07",
+            "external_id": "129700",
+            "title": "Стажёр QA Engineer",
+            "speciality": "qa",
+            "internship": false
+        },
+        {
+            "id": 2,
+            "active": true,
+            "company_name": "Груша",
+            "salary": "Не указана",
+            "location": "Удалённо",
+            "remote": true,
+            "url": "https://t.me/HR04dev",
+            "description": "Привет! Мы – Груша, небольшой финтех-стартап, связанный с процессингом платежей за рубежом. мы делаем криптопроекты и криптопродукты. Нам важен каждый член нашей команды.",
+            "external_id": "1",
+            "title": "Frontend Developer",
+            "speciality": "frontend",
+            "internship": false
+        }
+    ]
+}
+...
+```
 - *Response headers*
-    ```plaintext
-  content-length: 30803 
-  content-type: application/json 
-  date: Fri,26 Jul 2024 08:45:54 GMT 
-  server: uvicorn 
-    ```  
-  - **200 OK**:
-    ```json
-    "string"
-    ```
-  - **422 Validation Error**:
-      ```json
-      {
-          "detail": [
-              {
-                  "loc": [
-                      "string"
-                  ],
-                  "msg": "string",
-                  "type": "string"
-              }
-          ]
-      }
-      ```
+```plaintext
+content-length: 30803 
+content-type: application/json 
+date: Fri,26 Jul 2024 08:45:54 GMT 
+server: uvicorn 
+```  
+- **200 OK**:
+```json
+"string"
+```
+- **422 Validation Error**:
+```json
+{
+    "detail": [
+        {
+            "loc": [
+                "string"
+            ],
+            "msg": "string",
+            "type": "string"
+        }
+    ]
+}
+```
 
 ## 3.Получить одну конкретную вакансию
 **GET** `/jobs/{vacancy_id}`
@@ -161,26 +161,26 @@ curl -X POST "http://127.0.0.1:8000/api/jobs/" -H "accept: application/json" -H 
  - `vacancy_id` (integer): ID вакансии
 
 ### Возвращаемые данные:
-  - **200 OK**:
-    ```json
-    {
-        "external_id": 0,
-        "company": "string",
-        "title": "string",
-        "salary": "string",
-        "address": "string",
-        "requirements": "string",
-        "responsibilities": "string",
-        "description": "string"
-    }
-    ```
+- **200 OK**:
+```json
+{
+  "external_id": 0,
+  "company": "string",
+  "title": "string",
+  "salary": "string",
+  "address": "string",
+  "requirements": "string",
+  "responsibilities": "string",
+  "description": "string"
+}
+```
 
-    - **404 Not Found**:
-    ```json
-    {
-        "detail": "Job not found"
-    }
-    ```
+- **404 Not Found**:
+```json
+{
+  "detail": "Job not found"
+}
+```
 
 ### Пример запроса:
 ```bash
@@ -194,24 +194,24 @@ curl -X GET "http://127.0.0.1:8000/api/jobs/1" -H "accept: application/json"
 
 ### Возвращаемые данные:
 - **200 OK**:
-    ```json
-    {
-        "total_count": 100,
-        "data": [
-            "Уфа, улица Генерала Горбатова, 2",
-            "г. Краснодар, ул. им. Орджоникидзе/ул. Красноармейская, 46/32",
-            "Томск, проспект Кирова, 51Ас15",
-            "город Новосибирск, Окружная улица, 29в",
-            "Оренбург, улица Марины Расковой, 10А",
-            "Санкт-Петербург, Кушелевская дорога, 13к2",
-            "Баку",
-            "Курск, Хуторская улица, 2",
-            "Москва, Кутузовский проспект, 36с23",
-            "Москва, Микояновский проезд, 4Ас2",
-            ...
-        ]
-    }
-    ```
+```json
+{
+    "total_count": 100,
+    "data": [
+        "Уфа, улица Генерала Горбатова, 2",
+        "г. Краснодар, ул. им. Орджоникидзе/ул. Красноармейская, 46/32",
+        "Томск, проспект Кирова, 51Ас15",
+        "город Новосибирск, Окружная улица, 29в",
+        "Оренбург, улица Марины Расковой, 10А",
+        "Санкт-Петербург, Кушелевская дорога, 13к2",
+        "Баку",
+        "Курск, Хуторская улица, 2",
+        "Москва, Кутузовский проспект, 36с23",
+        "Москва, Микояновский проезд, 4Ас2",
+        ...
+    ]
+}
+```
 
 ### Пример запроса:
 ```bash
@@ -223,3 +223,4 @@ curl -X GET "http://127.0.0.1:8000/api/locations/" -H "accept: application/json"
 - 404 Not Found: Ресурс не найден.
 - 422 Validation Error: Ошибка валидации данных.
 - 400 Bad Request: Неверный запрос.
+
