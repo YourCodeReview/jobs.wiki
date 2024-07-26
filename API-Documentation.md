@@ -128,7 +128,7 @@ curl -X POST "http://127.0.0.1:8000/api/jobs/" -H "accept: application/json" -H 
     ...
     ```
 - *Response headers*
-    ```json
+    ```plaintext
   content-length: 30803 
   content-type: application/json 
   date: Fri,26 Jul 2024 08:45:54 GMT 
